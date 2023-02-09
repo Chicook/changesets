@@ -5,7 +5,7 @@
   "description": "A tool to help manage the versioning and changelogs for open source packages",
   "scripts": {
     "test": "jest",
-    "build": "preconstruct build",
+    "build": "node init && preconstruct build",
     "watch": "preconstruct watch",
     "postinstall": "preconstruct dev && manypkg check",
     "lint": "yarn lint:eslint && yarn lint:prettier",
@@ -30,7 +30,7 @@
   "contributors": [
     "Ben Conolly",
     "Mitchell Hamilton",
-    "Mateusz Burzyński <mateuszburzynski@gmail.com> (https://github.com/Andarist)"
+    "Mateusz Burzy\u0144ski <mateuszburzynski@gmail.com> (https://github.com/Andarist)"
   ],
   "license": "MIT",
   "dependencies": {
